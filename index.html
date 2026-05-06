@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API Node.js Pura - Lista de Usuários</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; background-color: #f4f4f9; }
+        h1 { color: #333; }
+        #mensagens-list { 
+            list-style: none; 
+            padding: 0; 
+            max-width: 600px;
+        }
+        .msg-item {
+            background: white;
+            padding: 15px;
+            margin-bottom: 10px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .msg-item strong {
+            display: block;
+            font-size: 1.1em;
+            color: #007bff;
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Mensagens da API api.nicchon.com</h1>
+    <p>Dados consumidos diretamente da API local: `GET http://localhost:3000/mensagens`</p>
+    
+    <ul id="mensagens-list">
+        </ul>
+
+    <script src="./index.js"></script>
+</body>
+</html>

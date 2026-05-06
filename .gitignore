@@ -1,0 +1,5 @@
+node_modules/
+package-lock.json
+
+# Dados gerados em runtime — começa vazio em cada clone, populado pelo POST
+db.json
